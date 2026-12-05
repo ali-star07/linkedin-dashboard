@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getGoogleSheetUrl, parseGoogleVisualizationResponse } from "@/lib/googleSheets";
+import { getGoogleSheetUrl, parseGoogleVisualizationResponse } from "../../../lib/googleSheets";
 
 export const dynamic = "force-dynamic";
 export const revalidate = 0;
